@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-plum-950: #160D31;
+  --color-plum-900: #1E1242;
+  --color-plum-800: #2C1B5B;
+  --color-amber-brand: #FFB81C;
+  --color-amber-brand-hover: #ECA406;
+  --color-canvas: #F6F6FA;
+  --color-stub-concert: #66389E;
+  --color-stub-conference: #0E746D;
+  --color-stub-theatre: #C03858;
+  --color-stub-sports: #1E5AA8;
+  --color-stub-festival: #9A4D16;
+  --color-stub-workshop: #3B358C;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-plum-900);
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+/* Ticket stub perforated edge between left date stub and right content */
+.ticket-perforation {
+  position: relative;
+}
+
+.ticket-perforation::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  right: -4px;
+  width: 8px;
+  background-image: radial-gradient(circle at center, #ffffff 3px, transparent 3.5px);
+  background-size: 8px 12px;
+  background-repeat: repeat-y;
+  pointer-events: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

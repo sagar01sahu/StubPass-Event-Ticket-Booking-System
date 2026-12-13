@@ -1,0 +1,6 @@
+{
+  "name": "StubPass — Event Ticket Booking System",
+  "description": "Discover upcoming concerts, conferences, sports, and theatre events, book tickets with atomic seat locking, and manage your bookings and event inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
